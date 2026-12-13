@@ -5,23 +5,23 @@ class NimCli < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/wasilak/nim/releases/download/v0.23.0/nim-darwin-amd64.zip"
-      sha256 "14a30ff21a914e02a5b36f09a80f83439f9c0b83ac6bfea01f27ce7558634375"
+      url "https://github.com/wasilak/nim/releases/download/v0.24.0/nim-darwin-amd64.zip"
+      sha256 "154562134e0644e99fc98deaa0e5f929863a82561743ebcba8a9fbcd8c4668c5"
     end
     on_arm do
-      url "https://github.com/wasilak/nim/releases/download/v0.23.0/nim-darwin-arm64.zip"
-      sha256 "5fa0cba384fa2d0e90447f776cf37711a936176e686dd03611bb95a001846061"
+      url "https://github.com/wasilak/nim/releases/download/v0.24.0/nim-darwin-arm64.zip"
+      sha256 "e5459567618a77825ded362a8b1c794df34b1f9b4901c244e503b6e350256011"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/wasilak/nim/releases/download/v0.23.0/nim-linux-amd64.zip"
-      sha256 "297b05cb48e08cf65260db8ac0aee2b0e117e0bd96a3b91fc9c12328cdfa9d2e"
+      url "https://github.com/wasilak/nim/releases/download/v0.24.0/nim-linux-amd64.zip"
+      sha256 "40fea139ccd3fd6ca488b499467255bee1d274b578717d195a3722c35688a1bc"
     end
     on_arm do
-      url "https://github.com/wasilak/nim/releases/download/v0.23.0/nim-linux-arm64.zip"
-      sha256 "94e195df0860b24ee8072553a21e7439ebe20090f4210d5840df073a51d05e57"
+      url "https://github.com/wasilak/nim/releases/download/v0.24.0/nim-linux-arm64.zip"
+      sha256 "fb6add2055991884d211db9d0097a54dbe3c29205eec5ab8c3063be0089be2de"
     end
   end
 
